@@ -14,7 +14,7 @@ const APP_CONFIG = {
   DIRECT_APK_URL: './masrofaty.apk',
 
   // رابط التحميل السحابي من Expo EAS
-  EXPO_APK_URL: 'https://expo.dev/artifacts/eas/qoFIMIHwkNveQ2T0fRGPPztavpLqoZ2AdMjurWF7JeQ.apk'
+  EXPO_APK_URL: 'https://www.mediafire.com/file/7vhyvhda97sx1mu/Masrofaty.apk/'
 };
 
 // تطبيق الروابط على الأزرار فور التحميل
