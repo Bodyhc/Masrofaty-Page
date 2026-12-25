@@ -11,7 +11,7 @@ const APP_CONFIG = {
   MEDIAFIRE_URL: 'https://www.mediafire.com/file/7vhyvhda97sx1mu/Masrofaty.apk/',
 
   // رابط التحميل المباشر المحلي
-  DIRECT_APK_URL: './masrofaty.apk',
+  DIRECT_APK_URL: 'https://www.mediafire.com/file/7vhyvhda97sx1mu/Masrofaty.apk/',
 
   // رابط التحميل السحابي من Expo EAS
   EXPO_APK_URL: 'https://www.mediafire.com/file/7vhyvhda97sx1mu/Masrofaty.apk/'
